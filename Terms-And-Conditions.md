@@ -30,7 +30,5 @@ We reserve the right, in our sole discretion, to terminate or suspend your licen
 9. Governing Law
 These Terms shall be governed by and construed in accordance with the laws of United Kingdom, without regard to its conflict of law principles. Any legal action or proceeding arising under these Terms shall be brought exclusively in the courts located in England.
 10. Contact Information
-If you have any questions, concerns, or feedback regarding these Terms, please contact us at:
-     Email: Wayn.Hackett@gmail.com
-     Website: None
+If you have any questions, concerns, or feedback regarding these Terms, please contact us at: - Email: Wayn.Hackett@gmail.com -  Website: None
 
